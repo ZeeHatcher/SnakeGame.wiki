@@ -13,3 +13,6 @@ Not only there is no "food" scattered around the field which the line can consum
 If the console window were to be resized smaller than the defined playable area, the game will crash with an out of range exception.  
 **Exception**  
 ![Crash Exception](images/bug_size.png)
+
+### Snakes moves faster vertically than horizontally
+During gameplay, vertical movement looks "faster" than horizontal movement, due to the text height being longer than the text width.
