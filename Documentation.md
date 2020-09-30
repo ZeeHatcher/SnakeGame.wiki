@@ -20,3 +20,6 @@ If the console window were to be resized smaller than the defined playable area,
 
 ### Snakes moves faster vertically than horizontally
 During gameplay, vertical movement looks "faster" than horizontal movement, due to the text height being longer than the text width.
+
+### Unnecessary color changing when user changed direction
+When the team changed the direction of the line, the line changed color according to the direction selected. The team sees this as a bug as it is unnecessary and it is confusing as well.
