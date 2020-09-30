@@ -7,6 +7,9 @@ SnakeGame is a console-based game where the player controls a snake that moves i
 **Game Flow**  
 ![Game Flow](images/flowchart.png)  
 
+**Main Menu**  
+![Main Menu](images/main_menu.png)  
+
 **Gameplay**  
 ![Gameplay](images/gameplay.png)  
 
