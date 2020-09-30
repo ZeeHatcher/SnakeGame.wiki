@@ -9,3 +9,7 @@ There is no implementation of food in the current build.
 Not only there is no "food" scattered around the field which the line can consume to get longer. When testing the program, the team realized that the line did not increase its length after time as well. In this case, the line was always going to be just a dot, which causes it to have no end game condition as the game ends whenever the line touches itself.
 
 ## Bugs
+### Game crash on smaller screen size
+If the console window were to be resized smaller than the defined playable area, the game will crash with an out of range exception.  
+**Exception**  
+![Crash Exception](images/bug_size.png)
