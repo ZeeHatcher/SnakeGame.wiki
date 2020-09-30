@@ -1,8 +1,9 @@
 # Documentation
 
-## Issues discovered
-
-
+## Missing Feature
+**Missing Food**
+![Missing Food](images/missing_food.png) 
+There is no implementation of food in the current build. 
 
 
 ## No end game condition
