@@ -11,6 +11,11 @@ Not only there is no "food" scattered around the field which the line can consum
 ### Missing Score System
 There is no way for the player to earn any score when playing the game.
 
+### Play area borders
+The current game does not have a border around the play area, making it difficult to see where the edges are.
+
+### Game over on hitting snake
+Game over does not occur when the snake hits itself.
 
 ## Bugs
 ### Game crash on smaller screen size
